@@ -1,137 +1,147 @@
-# Networking Basics — Practical Labs
+<h1 align="center">✦ Networking Basics — The Dungeon Archive</h1>
 
-**Cisco Networking Academy · Networking Basics · Cisco Packet Tracer**
+<p align="center">
+  <em>A collection of network explorations, configurations and discoveries.</em>
+  <br>
+  <em>Um arquivo de explorações, configurações e descobertas em redes de computadores.</em>
+</p>
 
-A collection of practical networking laboratories developed throughout the Cisco Networking Academy — Networking Basics course.
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-NETWORKING%20BASICS-282038?style=flat-square" alt="Project">
+  <img src="https://img.shields.io/badge/TOOL-CISCO%20PACKET%20TRACER-8878A0?style=flat-square" alt="Tool">
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-D0C8A0?style=flat-square" alt="Status">
+</p>
 
-Uma coleção de laboratórios práticos de redes de computadores desenvolvidos ao longo do curso Conceitos Básicos de Redes, da Cisco Networking Academy.
+<p align="center">
+  ✦ ─────────────── ❧ ─────────────── ✦
+</p>
 
----
-
-## About the Project | Sobre o Projeto
-
-**EN**
-
-This repository documents the practical application of networking concepts studied throughout the Networking Basics course.
-
-It brings together network simulations, device configurations, connectivity tests and technical documentation developed using Cisco Packet Tracer.
-
-**PT**
-
-Este repositório documenta a aplicação prática dos conceitos de redes de computadores estudados ao longo do curso Conceitos Básicos de Redes.
-
-O projeto reúne simulações de redes, configurações de dispositivos, testes de conectividade e documentação técnica desenvolvidos utilizando o Cisco Packet Tracer.
-
-## Motivation | Motivação
+## ❧ The Archive | O Arquivo
 
 **EN**
 
-Understanding how computer networks work goes beyond studying protocols, architectures and communication models. It also requires putting that knowledge into practice.
+Every network has a structure, every connection has a purpose, and every configuration tells a story.
 
-Throughout the course, I chose to consolidate the theoretical content before moving on to the practical activities. This repository represents the next step in that learning process: revisiting the course exercises, building network simulations and documenting the results.
+This repository is a collection of practical laboratories developed throughout the Cisco Networking Academy — Networking Basics course. It documents my journey through network exploration, device configuration, communication protocols and connectivity testing.
 
-The goal is to turn theoretical knowledge into practical experience while developing the ability to configure, analyze and troubleshoot network environments.
+Using Cisco Packet Tracer, I turn theoretical concepts into simulated environments, recording each activity, its configurations and the results obtained.
 
 **PT**
 
-Compreender o funcionamento das redes de computadores vai além de estudar protocolos, arquiteturas e modelos de comunicação. Também é necessário colocar esse conhecimento em prática.
+Toda rede possui uma estrutura, toda conexão tem um propósito e cada configuração conta uma história.
 
-Ao longo do curso, optei por consolidar o conteúdo teórico antes de avançar para as atividades práticas. Este repositório representa a próxima etapa desse processo de aprendizagem: revisitar os exercícios do curso, construir simulações de redes e documentar os resultados.
+Este repositório reúne laboratórios práticos desenvolvidos ao longo do curso Conceitos Básicos de Redes, da Cisco Networking Academy. Ele documenta minha jornada pela exploração de redes, configuração de dispositivos, protocolos de comunicação e testes de conectividade.
 
-O objetivo é transformar o conhecimento teórico em experiência prática, desenvolvendo a capacidade de configurar, analisar e solucionar problemas em ambientes de rede.
+Utilizando o Cisco Packet Tracer, transformo conceitos teóricos em ambientes simulados, registrando cada atividade, suas configurações e os resultados obtidos.
 
-## Learning Objectives | Objetivos de Aprendizagem
+## ✦ The Journey | A Jornada
 
-- Apply fundamental networking concepts through practical simulations.
+**EN**
+
+Understanding computer networks requires more than memorizing protocols and architectures. It requires experimentation, observation and problem-solving.
+
+I chose to consolidate the theoretical content before moving on to the practical activities. This archive represents the next stage of that process: revisiting the exercises, building simulations and documenting what I learn along the way.
+
+Each laboratory is an opportunity to investigate how network components interact, understand why configurations work and develop the ability to troubleshoot communication problems.
+
+**PT**
+
+Compreender redes de computadores exige mais do que memorizar protocolos e arquiteturas. É necessário experimentar, observar e solucionar problemas.
+
+Optei por consolidar o conteúdo teórico antes de avançar para as atividades práticas. Este arquivo representa a próxima etapa desse processo: revisitar os exercícios, construir simulações e documentar o que aprendo durante o percurso.
+
+Cada laboratório é uma oportunidade de investigar como os componentes de uma rede interagem, compreender o funcionamento das configurações e desenvolver a capacidade de solucionar problemas de comunicação.
+
+## 📜 Learning Objectives | Objetivos de Aprendizagem
+
+- Explore fundamental networking concepts through practical simulations.
 - Configure network devices and communication interfaces.
-- Work with IPv4, IPv6 and network addressing.
-- Understand network services and communication protocols.
+- Understand IPv4, IPv6 and network addressing.
+- Investigate network services and communication protocols.
 - Perform connectivity tests and troubleshoot network issues.
-- Document configurations, procedures and laboratory results.
+- Record configurations, procedures and laboratory findings.
 
-- Aplicar conceitos fundamentais de redes por meio de simulações práticas.
+- Explorar conceitos fundamentais de redes por meio de simulações práticas.
 - Configurar dispositivos de rede e interfaces de comunicação.
-- Trabalhar com IPv4, IPv6 e endereçamento de redes.
-- Compreender serviços de rede e protocolos de comunicação.
-- Realizar testes de conectividade e solucionar problemas de rede.
-- Documentar configurações, procedimentos e resultados dos laboratórios.
+- Compreender IPv4, IPv6 e endereçamento de redes.
+- Investigar serviços de rede e protocolos de comunicação.
+- Realizar testes de conectividade e solucionar problemas.
+- Registrar configurações, procedimentos e resultados dos laboratórios.
 
-## Topics Covered | Conteúdos Abordados
+## 🗺️ Areas of Exploration | Áreas de Exploração
 
-The laboratories follow the subjects introduced throughout the Networking Basics course.
+The following subjects guide the practical activities throughout the course.
 
-Os laboratórios acompanham os conteúdos apresentados ao longo do curso Conceitos Básicos de Redes.
+Os seguintes assuntos orientam as atividades práticas desenvolvidas ao longo do curso.
 
-| Area / Área | Topics / Conteúdos |
+| Field | Subjects |
 |---|---|
-| Network Fundamentals / Fundamentos de Redes | Network components, topologies and communication models |
-| Ethernet & Switching / Ethernet e Comutação | Ethernet frames, MAC addressing and switching |
-| IP Addressing / Endereçamento IP | IPv4, IPv6, subnetting and DHCP |
-| Network Communication / Comunicação em Rede | ARP, ICMP, TCP and UDP |
-| Routing / Roteamento | Gateways, routing between networks and NAT |
-| Network Services / Serviços de Rede | DNS, HTTP, FTP and other application services |
-| Troubleshooting / Solução de Problemas | IP configuration, connectivity tests and diagnostic utilities |
+| **Network Fundamentals** | Network components, topologies and communication models |
+| **Ethernet & Switching** | Ethernet frames, MAC addressing and switching |
+| **IP Addressing** | IPv4, IPv6, subnetting and DHCP |
+| **Network Communication** | ARP, ICMP, TCP and UDP |
+| **Routing** | Gateways, routing between networks and NAT |
+| **Network Services** | DNS, HTTP, FTP and application services |
+| **Troubleshooting** | IP configuration, connectivity tests and diagnostic utilities |
 
-## Repository Structure | Estrutura do Repositório
+## 🏰 Laboratory Records | Registros dos Laboratórios
 
-Each laboratory is organized in its own directory, containing its simulation files, documentation and relevant screenshots.
+Each completed activity becomes a documented record in this archive.
 
-Cada laboratório é organizado em seu próprio diretório, contendo os arquivos de simulação, documentação e capturas de tela relevantes.
+Cada atividade concluída torna-se um registro documentado neste arquivo.
 
-```text
-netacad-networking-basics-labs/
-│
-├── README.md
-│
-├── 01-lab-name/
-│   ├── README.md
-│   ├── simulation.pkt
-│   └── screenshots/
-│
-├── 02-lab-name/
-│   ├── README.md
-│   ├── simulation.pkt
-│   └── screenshots/
-│
-└── ...
-```
+| No. | Laboratory | Status |
+|:---:|---|:---:|
+| 01 | [Wireless Router & Client Configuration](01-configurar-roteador-sem-fio-e-clientes/) | ✦ Completed |
 
-## Tools & Technologies | Ferramentas e Tecnologias
+<p align="center">
+  <em>More explorations will be recorded as the journey continues.</em>
+  <br>
+  <em>Novas explorações serão registradas conforme a jornada avançar.</em>
+</p>
 
-- **Cisco Packet Tracer** — Network simulation and device configuration.
-- **Networking Protocols** — TCP/IP, Ethernet and related protocols.
-- **Markdown** — Technical documentation.
+## 🧰 Tools of the Trade | Ferramentas
 
-- **Cisco Packet Tracer** — Simulação de redes e configuração de dispositivos.
-- **Protocolos de Rede** — TCP/IP, Ethernet e protocolos relacionados.
-- **Markdown** — Documentação técnica.
+| Tool | Purpose |
+|---|---|
+| **Cisco Packet Tracer** | Network simulation and device configuration |
+| **Networking Protocols** | TCP/IP, Ethernet and related protocols |
+| **Markdown** | Technical documentation |
 
-## How to Explore | Como Explorar
+## 📖 How to Explore | Como Explorar
 
 **EN**
 
-Each laboratory contains its own documentation and simulation files. Browse the directories to explore the activities, understand their objectives and inspect the network configurations.
+Each laboratory has its own directory containing documentation, screenshots, activity instructions and simulation files when available.
 
-To open the simulations, use Cisco Packet Tracer.
+Browse the laboratory records to explore the objectives, configurations, topology and connectivity tests. Compatible simulation files can be opened using Cisco Packet Tracer.
 
 **PT**
 
-Cada laboratório possui sua própria documentação e seus arquivos de simulação. Navegue pelos diretórios para conhecer as atividades, compreender seus objetivos e examinar as configurações de rede.
+Cada laboratório possui seu próprio diretório, contendo documentação, capturas de tela, enunciados e arquivos de simulação quando disponíveis.
 
-Para abrir as simulações, utilize o Cisco Packet Tracer.
+Explore os registros para conhecer os objetivos, configurações, topologias e testes de conectividade. Os arquivos de simulação compatíveis podem ser abertos utilizando o Cisco Packet Tracer.
 
-## References & Acknowledgements | Referências e Agradecimentos
+## ✧ References & Acknowledgements | Referências e Agradecimentos
 
-This project is based on the learning content and practical exercises provided by **Cisco Networking Academy — Networking Basics**.
+This project is based on the learning materials and practical exercises provided by **Cisco Networking Academy — Networking Basics**.
 
-Este projeto tem como referência os conteúdos de aprendizagem e as atividades práticas disponibilizados pela **Cisco Networking Academy — Conceitos Básicos de Redes**.
+Este projeto tem como referência os materiais de aprendizagem e as atividades práticas disponibilizados pela **Cisco Networking Academy — Conceitos Básicos de Redes**.
 
-The repository is an independent educational project and is not affiliated with or officially endorsed by Cisco.
+This is an independent educational project and is not affiliated with or officially endorsed by Cisco.
 
-Este repositório é um projeto educacional independente, sem vínculo ou endosso oficial da Cisco.
+Este é um projeto educacional independente, sem vínculo ou endosso oficial da Cisco.
 
 ---
 
-**Developed as part of my Computer Networks studies.**
-
-**Desenvolvido como parte dos meus estudos em Redes de Computadores.**
+<p align="center">
+  ✦ ─────────────── ❧ ─────────────── ✦
+  <br>
+  <em>Every discovery begins with curiosity.</em>
+  <br>
+  <em>Toda descoberta começa com a curiosidade.</em>
+  <br><br>
+  <em>Developed as part of my Computer Networks studies.</em>
+  <br>
+  <em>Desenvolvido como parte dos meus estudos em Redes de Computadores.</em>
+</p>
