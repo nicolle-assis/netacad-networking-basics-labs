@@ -1,4 +1,4 @@
-<h1 align="center">✦ Networking Basics — The Dungeon Archive</h1>
+ <h1 align="center">✦ Networking Basics — The Dungeon Archive</h1>
 
 <p align="center">
   <em>A collection of network explorations, configurations and discoveries.</em>
@@ -93,6 +93,7 @@ Cada atividade concluída torna-se um registro documentado neste arquivo.
 | No. | Laboratory | Status |
 |:---:|---|:---:|
 | 01 | [Wireless Router & Client Configuration](01-configurar-roteador-sem-fio-e-clientes/) | ✦ Completed |
+| 02 | [Connecting to a Web Server](02-conex%C3%A3o-com-um-servidor-da-web/) | ✦ Completed |
 
 <p align="center">
   <em>More explorations will be recorded as the journey continues.</em>
