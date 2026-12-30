@@ -1,0 +1,80 @@
+Packet Tracer – Configuração do DHCP em um Roteador Wireless (sem fio)
+
+Objetivos:
+Conectar 3 PCs a um roteador sem fio
+Alterar a configuração do DHCP para uma faixa de rede específica
+Configurar os clientes para obter seus endereços por DHCP
+Histórico/Cenário
+Um usuário doméstico quer usar um roteador sem fio para conectar 3 PCs. Todos os 3 PCs devem obter seus endereços automaticamente a partir do roteador sem fio.
+
+Instruções
+Parte 1: Configurar a topologia de rede
+a.  Adicione três PCs genéricos.
+
+b.  Conecte cada PC a uma porta Ethernet a um roteador sem fio com cabos diretos.
+
+Parte 2: Observar as configurações DHCP padrão
+a.  Após as luzes amarelas ficarem verdes, clique em PC0. Clique na guia Desktop. Selecione IP Configuration. Selecione DHCP para receber um endereço IP do roteador habilitado para DHCP.
+
+b.  Feche a janela IP Configuration.
+
+c.  Abra um Navegador Web.
+
+d.  Digite o endereço IP do gateway padrão registrado anteriormente no campo URL. Quando solicitado, insira o nome de usuário admin e a senha admin.
+
+e.  Role pela página Configuração Básica para visualizar as configurações padrão, incluindo o endereço IP padrão do roteador sem fio.
+
+f.   Observe que o DHCP está ativado, o endereço inicial da faixa DHCP e a faixa dos endereços disponíveis aos clientes.
+
+Parte 3: Altere os endereços IP padrão do roteador sem fio.
+a.  Na seção Configurações do IP do Roteador, altere o endereço IP para: 192.168.5.1.
+
+b.   Vá até o final da página e clique em Save Settings (Salvar Configurações).
+
+c.  Se tudo for feito corretamente, a página Web exibirá uma mensagem de erro. Feche o navegador Web.
+
+d.  Clique em IP Configuration para renovar o endereço IP atribuído. Clique em Static (Estático). Clique em DHCP para receber novas informações de endereço IP do roteador sem fio.
+
+e.  Abra o Navegador Web, digite o endereço IP 192.168.5.1 no campo URL. Quando solicitado, insira o nome de usuário admin e a senha admin.
+
+Parte 4: Altere o intervalo de endereços DHCP padrão.
+a.  Observe que o endereço IP inicial do servidor DHCP é atualizado para a mesma rede do IP do roteador.
+
+b.  Altere o endereço IP inicial de 192.168.5.100 para 192.168.5.126.
+
+c.  Altere o Número Máximo de Usuários para 75.
+
+d.   Vá até o final da página e clique em Save Settings (Salvar Configurações). Feche o Navegador Web.
+
+e.  Clique em IP Configuration para renovar o endereço IP atribuído. Clique em  Static (Estático). Clique em DHCP para receber novas informações de endereço IP do roteador sem fio.
+
+f.   Selecione Command Prompt. Insira ipconfig.
+
+
+Parte 5: Ative o DHCP nos outros PCs.
+a.  Clique em PC1.
+
+b.  Selecione a guia Desktop.
+
+c.  Selecione Configuração de IP.
+
+d.  Clique em DHCP.
+
+e.  Feche a janela de configuração de
+
+f.   Ative o DHCP no PC2 seguindo as etapas para o PC1.
+
+Parte 6: Verifique a conectividade
+a.  Clique no PC2 e selecione a guia Desktop.
+
+b.  Selecione Command Prompt.
+
+c.  Digite ipconfig no prompt para visualizar a configuração de IP.
+
+d.   No prompt, digite ping 192.168.5.1 para pingar o roteador wireless.
+
+e.  Execute o comando ping 192.168.5.126 para fazer ping em PC0.
+
+f.   No prompt, digite ping 192.168.5.127 para fazer ping em PC1.
+
+g.  Os pings para todos os dispositivos devem ser bem-sucedidos.
